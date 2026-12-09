@@ -1,0 +1,133 @@
+* { 
+    box-sizing: border-box; 
+}
+
+body { 
+    margin: 0; 
+    font-family: Inter, Arial, sans-serif; 
+    background: #f5f5f5; 
+    color: #111; 
+}
+header { 
+    padding: 60px 0 0; 
+    border-bottom: 1px solid #e3e3e3; 
+}
+
+header h1 { 
+    margin: 0 0 8px; 
+    font-size: 56px; 
+    font-weight: 800; 
+    line-height: 1.1; 
+}
+
+header p { 
+    margin: 0 0 40px; 
+    font-size: 16px; 
+}
+
+.container { 
+    width: min(680px, calc(100% - 40px)); 
+    margin: 0 auto; 
+}
+
+.filters { 
+    display: flex; 
+    gap: 20px; 
+    padding-bottom: 20px; 
+}
+
+.field { 
+    display: block; 
+}
+
+.field span { 
+    display: block; 
+    margin-bottom: 6px; 
+    font-size: 12px; 
+    color: #777; 
+}
+
+.name-field { 
+    flex: 1; 
+}
+
+.school-field { 
+    width: 213px; 
+}
+
+.search, 
+.school { 
+    display: block; 
+    width: 100%; 
+    height: 36px; 
+    padding: 0 10px; 
+    font-family: inherit; 
+    font-size: 13px; 
+    background: white; 
+    border: 1px solid #e3e3e3; 
+    border-radius: 4px; 
+    outline: none; 
+}
+
+.search:focus, 
+.school:focus { 
+    border-color: #999; 
+}
+
+.search::placeholder { 
+    color: #bbb; 
+}
+
+main { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 20px; 
+    padding: 20px 0 60px; 
+}
+
+.card { 
+    background: white; 
+    border-radius: 4px; 
+    overflow: hidden; 
+    box-shadow: 0 1px 3px #0001; 
+}
+
+.card img { 
+    display: block; 
+    width: 100%; 
+    height: 190px; 
+    object-fit: cover; 
+    object-position: center 20%; 
+}
+
+.card-body { 
+    padding: 24px; 
+}
+
+.name-h2 { 
+    margin: 0 0 14px; 
+    font-size: 16px; 
+    font-weight: 600; 
+}
+
+.card p { 
+    margin: 0 0 8px; 
+    font-size: 13px; 
+    color: #333; 
+}
+
+.card p:last-child { 
+    margin: 0; 
+}
+
+.empty { 
+    grid-column: 1 / -1; 
+    color: #777; 
+    font-size: 14px; 
+}
+
+.school { 
+    appearance: none; 
+    color: #999; 
+    background: white url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><path d='M1 1l4 4 4-4' fill='none' stroke='%23666' stroke-width='1.5'/></svg>") no-repeat right 10px center; 
+}
